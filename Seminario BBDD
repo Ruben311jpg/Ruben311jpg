@@ -1,0 +1,29 @@
+---
+  title: "Seminario Bases de Datos"
+subtitle: "Consumo de alchol y sus efectos"
+author: "Daniel Navajas Comba, Rubén Peña Pérez y Andrés Carballo Pardal"
+date: "`r Sys.Date()`"
+output: 
+  html_document:
+  keep_md: true
+self_contained: true
+---
+# Cargar el paquete RPostgres
+  library(DBI)
+library(RPostgres)
+
+# Conectar a la base de datos PostgreSQL / ESTO TODAVÍA HAY QUE CAMBIARLO
+con <- dbConnect(RPostgres::Postgres(),
+                 dbname = "postgres",  # Nombre de la base de datos
+                 host = "localhost",           # Dirección del host
+                 port = 5432,                  # Puerto de PostgreSQL
+                 user = "postgres",          # Tu usuario de PostgreSQL
+                 password = "postgres")   # Tu contraseña de PostgreSQL
+
+# Fuente : https://www.who.int/data/gho/data/themes/topics/sdg-target-3_5-substance-abuse?lang=en
+
+## Introducción
+
+## Objetivos/Preguntas
+## Metodología y Resultados
+### Creación de tablas
